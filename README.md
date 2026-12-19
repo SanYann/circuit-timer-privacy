@@ -6,7 +6,7 @@ Circuit Timer (« Circuit Timer : Tabata, HIIT » sur l'App Store) est une appli
 
 ## Données collectées
 
-**Aucune.** Le développeur de Circuit Timer ne reçoit et ne conserve aucune de vos données personnelles. L'application ne contient ni compte utilisateur, ni publicité, ni outil d'analyse. Le seul serveur utilisé est le relais de connexion Strava décrit plus bas, qui ne sert que si vous connectez Strava et n'enregistre rien.
+**Uniquement si vous connectez Strava :** vos séances terminées (nom du circuit, heure de début, durée, tours et exercices) sont envoyées sur votre compte Strava. Le développeur n'y a pas accès. Sans Strava, aucune donnée n'est collectée. Le développeur de Circuit Timer ne reçoit et ne conserve aucune de vos données personnelles. L'application ne contient ni compte utilisateur, ni publicité, ni outil d'analyse. Le seul serveur utilisé est le relais de connexion Strava décrit plus bas, qui ne sert que si vous connectez Strava et n'enregistre rien.
 
 ## Données stockées sur votre appareil
 
@@ -42,7 +42,7 @@ Circuit Timer ("Circuit Timer: Tabata, HIIT" on the App Store) is an iPhone inte
 
 ## Data collected
 
-**None.** The developer of Circuit Timer does not receive or keep any of your personal data. The app has no user account, no ads and no analytics. The only server involved is the Strava sign-in relay described below, which is used only if you connect Strava and stores nothing.
+**Only if you connect Strava:** your finished workouts (circuit name, start time, duration, rounds and exercises) are sent to your Strava account. The developer has no access to them. Without Strava, no data is collected. The developer of Circuit Timer does not receive or keep any of your personal data. The app has no user account, no ads and no analytics. The only server involved is the Strava sign-in relay described below, which is used only if you connect Strava and stores nothing.
 
 ## Data stored on your device
 
